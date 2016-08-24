@@ -2,8 +2,9 @@
 MSniper working with **NecroBotv0.9.5 or upper** .You can use everytime because program communicating with NecroBot and it will send pokemon location,so catch doing NecroBot.MSniper can working multiple NecroBot and same pokemon location will send all working bot at the same time.
 
 # Configuration
+- `"CatchPokemon": true` of course **TRUE**
 - `"SnipeAtPokestops": false` set **FALSE** we don't need anymore
-You don't need another configuring, program will work.
+You don't need another configuring, program will work (if it TRUE MSniper will now work).
 - `"DisableHumanWalking": true` (**if snipping doesn't work try it but your own risk**)
 
 # File Information
