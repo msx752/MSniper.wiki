@@ -8,7 +8,7 @@ You don't need another configuring, program will work (if it TRUE MSniper will n
 - `"DisableHumanWalking": true` (**if snipping doesn't work try it but your own risk**)
 
 # File Information
-- **registerProtocol.bat:** registering pokesniper2:// protocols  (if you change file location, you have to run again. maybe first you need run removeProtocol.bat)
+- **registerProtocol.bat:** registering **msniper://** and **pokesniper2://** protocols  (if you change file location, you have to run again. maybe first you need run removeProtocol.bat)
 - **removeProtocol.bat:** removing pokesniper2:// protocols
 - **resetSnipeList.bat:** reseting all working bot's snipping queues
 
