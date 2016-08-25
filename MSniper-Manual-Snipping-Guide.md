@@ -12,10 +12,20 @@ You don't need another configuring, program will work (if it TRUE MSniper will n
 - **removeProtocol.bat:** removing pokesniper2:// protocols
 - **resetSnipeList.bat:** reseting all working bot's snipping queues
 
+# Protocols
+- msniper://
+- pokesniper2://
+
+  #### Protocol Example
+  - msniper://Dragonite 12.193245,-120.352751
+
 # Usage
 - run NecroBot (doesn't matter how many use bot for MSniper)
 - run once **registerProtocol.bat** (if you change file location, you have to run again)
-- use any snipe website such as pokezz, skiplagged
+- use any snipe website such as pokezz, skiplagged or use manual snipping
+
+  #### Manual Snipping Example
+  - 'Dragonite 12.193245,-120.352751'
 
 # Download Latest Version
 - [MSniper Latest](https://github.com/msx752/MSniper/releases/latest)
