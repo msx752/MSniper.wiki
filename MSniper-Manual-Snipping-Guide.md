@@ -26,7 +26,7 @@ You don't need another configuring, program will work (if it TRUE MSniper will n
 - use any snipe website such as pokezz, skiplagged or use manual snipping
 
   #### Manual Snipping Example
-  - `Dragonite 12.193245,-120.352751
+  - `Dragonite 12.193245,-120.352751`
 
 # Download Latest Version
 - [MSniper Latest](https://github.com/msx752/MSniper/releases/latest)
